@@ -15,6 +15,7 @@ public class Address {
     @Id
     private String id;
 
+    @Column(name = "street")
     private String street;
 
     private String city;
