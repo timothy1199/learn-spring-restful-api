@@ -3,7 +3,7 @@ Accept: application/json
 Content-Type: application/json
 
 {
-  "username": "timo",
+  "username": "timothy",
   "password": "rahasia",
-  "name": "Timo"
+  "name": "Timothy"
 }
